@@ -26,7 +26,3 @@ Check that you chose the correct game folder. Other patches or a different build
 
 Close the installer. If it reports an invalid package, move `Vivi_EN_Package_v1.0.0` out of the game folder and run option **1** again with an internet connection. Leave `Vivi_EN_Backup` in place.
 
-### How do I check for updates?
-
-Select **2 — Check for Updates**. If a newer patch is available, visit [Releases](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases) for the matching installer and instructions.
-
