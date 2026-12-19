@@ -1,20 +1,25 @@
 # Vivi and the Magic Island
 
-**Unofficial English translation & bug fixes** · Windows 64-bit · Original game required
+[![Latest release](https://img.shields.io/github/v/release/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo?style=flat-square&label=release&color=25855a)](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases/latest)
+![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-2563a9?style=flat-square)
+![English](https://img.shields.io/badge/language-English-25855a?style=flat-square)
+[![Installer downloads](https://img.shields.io/github/downloads/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/Vivi_EN_Online.bat?displayAssetName=false&label=installer%20downloads&style=flat-square&color=2563a9)](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases)
 
-[**Download the installer**](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases/download/v1.0.0/Vivi_EN_Online.bat) · [Releases](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases) · [Report an issue](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/issues/new)
+**Unofficial English translation & bug fixes** for the original Windows game by X-Rabbit.
+
+[**Download the installer**](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases/download/v1.0.0/Vivi_EN_Online.bat) · [FAQ](FAQ.md) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/issues/new)
 
 Play through the story in English, from the opening dialogue to the end credits. The patch also translates menus, character names, tutorials, stage descriptions and Artwork captions.
 
 ## Installation
 
-Close the game before you start. Allow about 2 GB of free space for installation and backups.
+You’ll need a copy of the original game and about 2 GB of free space. Close the game first.
 
 1. Place `Vivi_EN_Online.bat` next to the game’s `.exe` file.
 2. Run `Vivi_EN_Online.bat`.
 3. Select **1 — Install English Translation**.
 
-You only need the BAT file. It downloads the 2.23 MB patch from GitHub, checks the files and backs up the originals. If you already have the matching patch folder, the installer reuses it. Your saves stay in place.
+The installer downloads the 2.23 MB patch and backs up the original files. Keep the `Vivi_EN_Backup` folder so you can undo the installation. Your saves stay in place.
 
 ## What’s fixed
 
@@ -31,17 +36,11 @@ You only need the BAT file. It downloads the 2.23 MB patch from GitHub, checks t
 
 ## Restore the original game
 
-Keep the `Vivi_EN_Backup` folder. Close the game, run the same BAT file and select **3 — Restore Original Game**. Confirm with **Y**. Restoration works offline.
+Close the game, run the same BAT file and select **3 — Restore Original Game**. Confirm with **Y**. Restoration works offline.
 
-<details>
-<summary>Compatibility and file details</summary>
+## Project files
 
-- The installer uses 64-bit Windows PowerShell and checks the original files before applying the patch. If it reports incompatible files, start with a clean copy of the game.
-- The patch updates `data.unity3d` and `Managed/Assembly-CSharp.dll`. It does not include the game.
-- Select **2 — Check for Updates** to check the latest patch version on GitHub.
-- [VirusTotal report for this installer](https://www.virustotal.com/gui/file/a1feb81a3d50d4f5e2c03dbd5c6042880127d643250e30f6b4657383bfc3336c)
-
-</details>
+[Releases](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases) · [Installer source](Source/) · [File checks and recovery](SECURITY.md)
 
 ## Credits
 
