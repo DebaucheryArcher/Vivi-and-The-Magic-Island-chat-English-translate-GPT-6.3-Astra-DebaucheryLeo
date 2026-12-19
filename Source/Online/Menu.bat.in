@@ -1,0 +1,63 @@
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+set "VIVI_HOME=%~dp0"
+set "VIVI_SCRIPT=%~f0"
+set "VIVI_REPO=DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo"
+set "VIVI_TAG=v1.0.0"
+set "PS=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
+pushd "%SystemRoot%\System32" || exit /b 1
+echo.
+echo   Vivi and the Magic Island - English Translation
+echo   Patch %VIVI_TAG%   /   Windows installer 1.1.0 test
+echo   Translation    ChatGPT (GPT-6)
+echo   Testing ^& QA   Leonora's Debauchery
+echo.
+echo   Close the game first. Install downloads 2.23 MB from GitHub
+echo   if needed, backs up the originals and updates two game files.
+echo   Keep Vivi_EN_Backup to restore the game. Saves are untouched.
+echo.
+echo   [1] Install English Translation
+echo   [2] Check for Updates
+echo   [3] Restore Original Game
+echo   [0] Exit
+echo.
+"%SystemRoot%\System32\choice.exe" /C 1230 /N /M "Select an option: "
+if errorlevel 4 goto leave
+if errorlevel 3 goto restore
+if errorlevel 2 goto updates
+if not errorlevel 1 goto leave
+set "VIVI_MODE=install"
+goto apply
+:restore
+"%SystemRoot%\System32\choice.exe" /C YN /M "Restore original game files?"
+if errorlevel 2 goto leave
+if not errorlevel 1 goto leave
+set "VIVI_MODE=restore"
+:apply
+echo Running the local C# patch engine with Windows PowerShell...
+"%PS%" -NoLogo -NoProfile -NonInteractive -Command ^
+ "$ErrorActionPreference='Stop'; try {" ^
+ "if(![Environment]::Is64BitProcess){throw 'Use 64-bit Windows PowerShell.'};" ^
+ "$source=[IO.File]::ReadAllText($env:VIVI_SCRIPT); $marker='// LOCAL PATCH ENGINE';" ^
+ "$index=$source.LastIndexOf($marker,[StringComparison]::Ordinal); if($index -lt 0){throw 'Incomplete installer.'};" ^
+ "Add-Type -TypeDefinition $source.Substring($index) -Language CSharp;" ^
+ "[InstallEngine]::Run(($env:VIVI_MODE -eq 'install'),[Action[string]]{param($message) Write-Host $message})" ^
+ "}catch{Write-Host ('Setup stopped. '+$_.Exception.GetBaseException().Message);exit 1}"
+goto done
+:updates
+"%PS%" -NoLogo -NoProfile -NonInteractive -Command ^
+ "$ErrorActionPreference='Stop';try{" ^
+ "$url='https://api.github.com/repos/'+$env:VIVI_REPO+'/releases/latest';" ^
+ "$tag=(Invoke-RestMethod -Uri $url -TimeoutSec 20 -MaximumRedirection 0 -Headers @{'User-Agent'='Vivi-Translation'}).tag_name;" ^
+ "if($tag -notmatch '^v[0-9]+\.[0-9]+\.[0-9]+$'){throw 'Invalid tag'};Write-Host 'Latest patch:' $tag;" ^
+ "if([version]$tag.Substring(1) -gt [version]$env:VIVI_TAG.Substring(1)){Write-Host 'Get the matching installer from GitHub.'}else{Write-Host 'No newer patch found.'}" ^
+ "}catch{Write-Host 'Could not check GitHub releases.';exit 1}"
+:done
+set "RESULT=%ERRORLEVEL%"
+echo.
+pause
+popd
+exit /b %RESULT%
+:leave
+popd
+exit /b 0
