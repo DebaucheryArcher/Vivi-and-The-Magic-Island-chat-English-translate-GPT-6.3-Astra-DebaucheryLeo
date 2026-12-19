@@ -30,10 +30,3 @@ Close the installer. If it reports an invalid package, move `Vivi_EN_Package_v1.
 
 Select **2 — Check for Updates**. If a newer patch is available, visit [Releases](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases) for the matching installer and instructions.
 
-### Does it work on Android?
-
-The installer targets 64-bit Windows. Some players run the Windows game through Winlator. Compatibility varies by device, and there is no native Android installer.
-
-### How do I report a problem?
-
-Open an [issue](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/issues/new) with the stage number, what you did and what happened. For translation or layout issues, include the exact line or a cropped screenshot. Please keep private information and game files out of public reports.
