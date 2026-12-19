@@ -3,7 +3,7 @@
 [![Patch v1.0.0](https://img.shields.io/badge/patch-v1.0.0-25855a?style=flat-square)](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases/tag/v1.0.0)
 ![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-2563a9?style=flat-square)
 ![English](https://img.shields.io/badge/language-English-25855a?style=flat-square)
-[![Installer downloads](https://img.shields.io/github/downloads/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/Vivi_EN_Online.bat?displayAssetName=false&label=installer%20downloads&style=flat-square&color=2563a9)](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases)
+[![Installer downloads](https://img.shields.io/github/downloads/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/v1.0.0/Vivi_EN_Online.bat?displayAssetName=false&label=installer%20downloads&style=flat-square&color=2563a9)](https://github.com/DebaucheryArcher/Vivi-and-The-Magic-Island-chat-English-translate-GPT-6.3-Astra-DebaucheryLeo/releases)
 
 **Unofficial English translation & bug fixes** for the original Windows game by X-Rabbit.
 
